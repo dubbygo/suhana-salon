@@ -103,9 +103,9 @@
   /* booking */
   #booking{justify-content:flex-start}
   .book-form{display:grid;gap:12px;margin-top:20px}
-  .book-form input,.book-form select{width:100%;padding:13px 15px;border-radius:12px;border:1px solid rgba(201,162,39,.4);
-    background:rgba(255,246,236,.08);color:var(--cream);font-size:15px;outline:none}
-  .book-form input::placeholder{color:#b99aa6}
+  .book-form input,.book-form select{width:100%;padding:13px 15px;border-radius:12px;border:1px solid rgba(201,162,39,.55);
+    background:#fff;color:#241019;font-size:15px;outline:none}
+  .book-form input::placeholder{color:#9a7280}
   .book-form select option{color:#241019}
   .book-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .fine{font-size:12.5px;color:#b99aa6;margin-top:12px;line-height:1.6}
@@ -628,7 +628,7 @@ function makeScissors(){
   mirror(-6.42,-2.5,Math.PI/2);
   shelf(-6.35,-5.2,Math.PI/2);
   trolley(-2.1,-3.6,0.4);
-  var c=chair(-3.4,-2.5,Math.PI/2,M(0xe8b4c0,0.85));
+  var c=chair(-3.4,-2.5,Math.PI/2,M(0x8a2f5c,0.85));
   var client=makeClient({cape:0x1c1c22,robe:0x1c1c22,lean:-0.08,skin:SKIN,hair:HAIR_D});
   client.position.set(-3.4,0,-2.5);client.rotation.y=-Math.PI/2;scene.add(client);
   // hair lock held by stylist
@@ -674,8 +674,8 @@ function makeScissors(){
 function V3(x,y,z){return new THREE.Vector3(x,y,z);}
 var KEYS=[
   {p:0.00,pos:V3(0,2.35,13.9),look:V3(1.2,1.4,4.0)},
-  {p:0.20,pos:V3(0.6,1.75,3.6),look:V3(3.3,1.05,5.3)},
-  {p:0.42,pos:V3(1.2,1.9,-0.5),look:V3(-3.6,1.1,-2.6)},
+  {p:0.20,pos:V3(0.3,1.8,4.4),look:V3(3.3,1.1,5.2)},
+  {p:0.42,pos:V3(0.0,1.9,-3.8),look:V3(-3.3,1.1,-2.4)},
   {p:0.66,pos:V3(-0.4,2.05,-2.6),look:V3(3.6,1.05,-6.5)},
   {p:1.00,pos:V3(0,2.4,-3.2),look:V3(0,1.8,-11.2)}
 ];
